@@ -11,7 +11,7 @@ const cartItems = [
     id: '3',
     slug: 'flowing-green-dress',
     name: 'Flowing Green Dress',
-    price: 120.00,
+    price: 2800.00,
     image: 'https://picsum.photos/seed/4/100/133',
     imageHint: 'green dress',
     quantity: 1,
@@ -21,7 +21,7 @@ const cartItems = [
     id: '6',
     slug: 'organic-cotton-tee',
     name: 'Organic Cotton Tee',
-    price: 35.00,
+    price: 1500.00,
     image: 'https://picsum.photos/seed/7/100/133',
     imageHint: 'white t-shirt',
     quantity: 2,
@@ -30,7 +30,7 @@ const cartItems = [
 ];
 
 const subtotal = cartItems.reduce((acc, item) => acc + item.price * item.quantity, 0);
-const shipping = 5.00;
+const shipping = 100.00;
 const total = subtotal + shipping;
 
 const CartPage = () => {
@@ -64,12 +64,12 @@ const CartPage = () => {
                       <div className="flex-grow">
                         <Link href={`/products/${item.slug}`} className="font-bold hover:text-primary">{item.name}</Link>
                         <p className="text-sm text-muted-foreground">Size: {item.size}</p>
-                        <p className="text-sm text-muted-foreground">Price: ${item.price.toFixed(2)}</p>
+                        <p className="text-sm text-muted-foreground">Price: ₹{item.price.toFixed(2)}</p>
                       </div>
                       <div className="flex items-center gap-2">
                          <Input type="number" value={item.quantity} className="w-16 text-center" readOnly />
                       </div>
-                      <p className="font-bold w-20 text-right">${(item.price * item.quantity).toFixed(2)}</p>
+                      <p className="font-bold w-20 text-right">₹{(item.price * item.quantity).toFixed(2)}</p>
                       <Button variant="ghost" size="sm">Remove</Button>
                     </li>
                   ))}
@@ -85,16 +85,16 @@ const CartPage = () => {
               <CardContent className="space-y-4">
                 <div className="flex justify-between">
                   <span>Subtotal</span>
-                  <span>${subtotal.toFixed(2)}</span>
+                  <span>₹{subtotal.toFixed(2)}</span>
                 </div>
                 <div className="flex justify-between">
                   <span>Shipping</span>
-                  <span>${shipping.toFixed(2)}</span>
+                  <span>₹{shipping.toFixed(2)}</span>
                 </div>
                 <Separator />
                 <div className="flex justify-between font-bold text-lg">
                   <span>Total</span>
-                  <span>${total.toFixed(2)}</span>
+                  <span>₹{total.toFixed(2)}</span>
                 </div>
               </CardContent>
               <CardFooter>

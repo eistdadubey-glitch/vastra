@@ -34,7 +34,7 @@ const ProductCard = ({ product }: ProductCardProps) => {
         <p className="text-sm text-muted-foreground">{product.collection}</p>
       </CardContent>
       <CardFooter className="p-4 pt-0 flex justify-between items-center">
-        <p className="text-lg font-bold">${product.price.toFixed(2)}</p>
+        <p className="text-lg font-bold">₹{product.price.toFixed(2)}</p>
         <Button asChild variant="outline">
           <Link href={`/products/${product.slug}`}>View</Link>
         </Button>

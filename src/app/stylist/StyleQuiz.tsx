@@ -122,7 +122,7 @@ const StyleQuiz = () => {
                   <FormItem>
                     <FormLabel>Budget</FormLabel>
                     <FormControl>
-                      <Input placeholder="e.g., $150 - $200" {...field} />
+                      <Input placeholder="e.g., ₹2000 - ₹2500" {...field} />
                     </FormControl>
                     <FormMessage />
                   </FormItem>

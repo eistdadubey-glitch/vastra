@@ -43,7 +43,7 @@ const ProductPage = ({ params }: { params: { slug: string } }) => {
           </div>
           <div className="flex flex-col gap-4">
             <h1 className="text-3xl md:text-4xl font-headline">{product.name}</h1>
-            <p className="text-2xl font-bold font-body">${product.price.toFixed(2)}</p>
+            <p className="text-2xl font-bold font-body">₹{product.price.toFixed(2)}</p>
             <p className="text-foreground/80 leading-relaxed">{product.description}</p>
             
             <div className="flex items-center gap-4 pt-4">
