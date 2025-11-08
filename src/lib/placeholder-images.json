@@ -1,3 +1,64 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-image",
+      "description": "A tranquil landscape with natural tones, representing sustainability.",
+      "imageUrl": "https://images.unsplash.com/photo-1573612664822-d7d347da7b80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzdXN0YWluYWJsZSUyMGZhc2hpb258ZW58MHx8fHwxNzYyNTA4NDYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sustainable fashion"
+    },
+    {
+      "id": "product-1",
+      "description": "A person wearing a beige linen shirt.",
+      "imageUrl": "https://images.unsplash.com/photo-1665201462900-809f7773ff5f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxsaW5lbiUyMHNoaXJ0fGVufDB8fHx8MTc2MjU3MDI3NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "linen shirt"
+    },
+    {
+      "id": "product-2",
+      "description": "A close-up of a woven cotton fabric.",
+      "imageUrl": "https://images.unsplash.com/photo-1633527992904-53f86f81a23a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxvcmdhbmljJTIwY290dG9ufGVufDB8fHx8MTc2MjUwODQ2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "organic cotton"
+    },
+    {
+      "id": "product-3",
+      "description": "A model in a flowing green dress in a natural setting.",
+      "imageUrl": "https://images.unsplash.com/photo-1631084675579-20db768ae08a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxncmVlbiUyMGRyZXNzfGVufDB8fHx8MTc2MjU4ODk1M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "green dress"
+    },
+    {
+      "id": "product-4",
+      "description": "A pair of stylish, sustainably made trousers.",
+      "imageUrl": "https://images.unsplash.com/photo-1612653829925-ca7c5095129f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzdXN0YWluYWJsZSUyMHRyb3VzZXJzfGVufDB8fHx8MTc2MjU4ODk1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sustainable trousers"
+    },
+    {
+      "id": "product-5",
+      "description": "A person wearing a recycled wool sweater.",
+      "imageUrl": "https://images.unsplash.com/photo-1581497396202-5645e76a3a8e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3b29sJTIwc3dlYXRlcnxlbnwwfHx8fDE3NjI1MzMxNDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wool sweater"
+    },
+    {
+      "id": "product-6",
+      "description": "A simple white t-shirt made from organic cotton.",
+      "imageUrl": "https://images.unsplash.com/photo-1603924217873-6bab89f381de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3aGl0ZSUyMHQtc2hpcnR8ZW58MHx8fHwxNzYyNTc5NzY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "white t-shirt"
+    },
+    {
+      "id": "about-us-image",
+      "description": "Hands holding a plant shoot, symbolizing growth and sustainability.",
+      "imageUrl": "https://images.unsplash.com/photo-1747123561870-276eaacb3de3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzdXN0YWluYWJpbGl0eSUyMGdyb3d0aHxlbnwwfHx8fDE3NjI1ODg5NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sustainability growth"
+    },
+    {
+      "id": "stylist-quiz-bg",
+      "description": "A moodboard of fabric swatches and fashion sketches.",
+      "imageUrl": "https://images.unsplash.com/photo-1632613714614-e817d3814a8e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmYXNoaW9uJTIwbW9vZGJvYXJkfGVufDB8fHx8MTc2MjU4ODk1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fashion moodboard"
+    },
+    {
+      "id": "try-on-placeholder",
+      "description": "A generic silhouette for virtual try-on.",
+      "imageUrl": "https://images.unsplash.com/photo-1562183695-7368405b4730?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmYXNoaW9uJTIwc2lsaG91ZXR0ZXxlbnwwfHx8fDE3NjI1ODg5NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fashion silhouette"
+    }
+  ]
 }
